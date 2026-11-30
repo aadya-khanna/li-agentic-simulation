@@ -97,3 +97,4 @@ Full **7-day** seasons only. No smoke or truncated runs.
 | [091](091-scheduled-minimal-cron-20261127-0753.md) | `scheduled/minimal/cron-20261127-0753` | minimal | live | 2026-11-27 |
 | [092](092-scheduled-minimal-cron-20261128-0723.md) | `scheduled/minimal/cron-20261128-0723` | minimal | live | 2026-11-28 |
 | [093](093-scheduled-minimal-cron-20261129-2018.md) | `scheduled/minimal/cron-20261129-2018` | minimal | live | 2026-11-29 |
+| [094](094-scheduled-minimal-cron-20261130-0742.md) | `scheduled/minimal/cron-20261130-0742` | minimal | live | 2026-11-30 |
